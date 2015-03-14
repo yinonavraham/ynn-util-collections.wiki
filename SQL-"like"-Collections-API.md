@@ -9,7 +9,8 @@ All the examples bellow assume the following static imports:
 ##Where Clause##
     Collection<String> data = ...;
     Collection<String> result = selectFrom(data).where(not(isNull()));
-In the example above we define a collection with String data. Then we query the collection for all elements in the collection which are not `null`. The original data collection is not modified - the selection is done on a copy of the collection. Note- due to type inference issues in the example above there is a warning on the `isNull()` method. In order to avoid this warning you can use the following instead:
+In the example above we define a collection with `String` data. Then we query the collection for all elements in the collection which are not `null`. The original `data` collection is not modified - the selection is done on a copy of the collection.   
+Note- due to type inference issues in the example above there is a warning on the `isNull()` method. In order to avoid this warning you can use the following instead:
 
     Collection<String> result = selectFrom(data).where(not(isNull(String.class)));
 
@@ -27,7 +28,7 @@ The API has implementation for simple String predicates. The following example s
                       stringContains("a")
                    )
              );
-In the example above the result collection contains all the elements from the data collection which are not `null`, and start with "A", and contain "a".
+In the example above the `result` collection contains all the elements from the `data` collection which are not `null`, and start with "A", and contain "a".
 
 ##Order By Clause##
 It is also possible to order the collection as part of the query. This is done using a `Comparator` (similar to the Collections API).
