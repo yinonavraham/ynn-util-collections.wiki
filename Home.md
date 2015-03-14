@@ -7,4 +7,4 @@ Generic graph API for representing and manipulating graphs (of vertices and edge
 
 ##SQL "like" Collections##
 Collections which enable "SQL like" CRUD operations. In oppose to other similar solutions which uses parsing of strings with "SQL" statements, this framework is part of the java code - no parsing is done, no reflection is used. This enables design-time protection, no need to fail during runtime for the first time due to syntax error...   
-More details [here](../SQL-"like"-Collections-API).
+More details [here](SQL-"like"-Collections-API).
